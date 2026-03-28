@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 11
+names: ['Biscuit half roll Tango', 'Biscuit half roll cherchel', 'Chips Mahboul', 'Chips Master chips', 'Chocolate cookie bimo cookies', 'Dove soap', 'Hamoud selecto can', 'Ifruit juice', 'Raki tea', 'Rouiba juice', 'Venus Shampoo']
+
+roboflow:
+  workspace: algerian-grocery-products
+  project: algerian-grocery-products
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/algerian-grocery-products/algerian-grocery-products/dataset/4
